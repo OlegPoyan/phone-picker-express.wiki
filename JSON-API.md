@@ -5,7 +5,7 @@
 
 ### Devices
 **Device data example:**
-```
+```JSON
 {
   "device": {
     "slug": "nexus-pixel-xl",
