@@ -1,10 +1,10 @@
 # JSON API design
-## CRUD (Create, Read, Update, Destroy) API endpoints
-
+Still in development
 ***
 
-### Devices
-**Device data example:**
+## JSON objects returned by the API
+
+**Single device:**
 ```JSON
 {
   "device": {
@@ -71,11 +71,32 @@
 }
 ```
 
+**Multiple devices (thumbnails):**
+```JSON
+{
+  "devices":[{
+    "slug": "nexus-pixel-xl",
+    "title": "Nexus Pixel XL",
+    "thumbnail": "https://www.verizonwireless.com/smartphones/google-pixel-xl/"
+    }, {
+      "slug": "nexus-pixel",
+      "title": "Nexus Pixel",
+      "thumbnail": "https://www.verizonwireless.com/smartphones/google-pixel/"
+      }]
+}
+```
+
 ***
-### Retrieve Device
+## Endpoints
+### Retrieve a single Device
 `GET /api/devices/:slug`
 
-No authentication required, will return single article.
+No authentication required, will return single device.
+
+### Retrieve all Devices
+`GET /api/devices`
+
+No authentication required, will return multiple devices.
 
 ### Add to favorites
 `POST /api/devices/:slug/favorite`
