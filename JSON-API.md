@@ -9,7 +9,7 @@
 {
   "device": {
     "slug": "nexus-pixel-xl",
-    "title": "Nexus Pixel XL",{``
+    "title": "Nexus Pixel XL",
     "pictures":["https://www.verizonwireless.com/smartphones/google-pixel-xl/",
           "https://www.amazon.com/Google-Pixel-Quite-Black-32GB/dp/B071ZN4K8V"],
     "description": "Pixel, Phone by Google. 1st generation.",
