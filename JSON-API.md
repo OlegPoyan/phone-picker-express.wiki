@@ -89,7 +89,7 @@ Still in development
 ***
 ## Endpoints
 ### Retrieve a single Device (detailed info)
-`GET /api/devices/:slug`
+`GET /api/devices/:device`
 
 No authentication required, will return single device.
 
@@ -100,7 +100,7 @@ No authentication required, will return multiple devices.
 
 **Query parameters:**
 
-Limit number of devices returned:
+Limit number of devices returned (Default: 20).
 
 `?limit=20`
 
@@ -113,6 +113,6 @@ Filter by OS:
 `?os=Android`
 
 ### Retrieve two devices (detailed; for comparison)
-`GET /api/devices/compare/:slug1-:slug2`
+`GET /api/devices/compare/:device1-:device2`
 
 No authentication required, will return two detailed devices.
