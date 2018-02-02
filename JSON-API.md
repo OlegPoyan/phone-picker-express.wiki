@@ -88,26 +88,31 @@ Still in development
 
 ***
 ## Endpoints
-### Retrieve a single Device
+### Retrieve a single Device (detailed info)
 `GET /api/devices/:slug`
 
 No authentication required, will return single device.
 
-### Retrieve all Devices
+### Retrieve multiple devices
 `GET /api/devices`
 
 No authentication required, will return multiple devices.
 
-### Add to favorites
-`POST /api/devices/:slug/favorite`
+**Query parameters:**
 
-Authentication required, returns the Device
+Limit number of devices returned:
 
-No additional parameters required
+`?limit=20`
 
-### Remove from favorites
-`DELETE /api/devices/:slug/favorite`
+Filter by brand:
 
-Authentication required, returns the Device
+`?brand=Samsung`
 
-No additional parameters required
+Filter by OS:
+
+`?os=Android`
+
+### Retrieve two devices (detailed; for comparison)
+`GET /api/devices/compare/:slug1-:slug2`
+
+No authentication required, will return two detailed devices.
