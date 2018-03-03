@@ -82,7 +82,9 @@ Still in development
       "slug": "nexus-pixel",
       "title": "Nexus Pixel",
       "thumbnail": "https://www.verizonwireless.com/smartphones/google-pixel/"
-      }]
+      }],
+     "phonesCount": 1
+    
 }
 ```
 
