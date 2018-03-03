@@ -100,17 +100,25 @@ No authentication required, will return multiple devices.
 
 **Query parameters:**
 
-Limit number of devices returned (Default: 20).
+Limit number of devices returned (Default: 20). For pagination purposes.
 
 `?limit=20`
 
-Filter by brand:
+Offset number of devices returned (Default: 0). For pagination purposes.
 
-`?brand=Samsung`
+`?offset=20`
 
 Filter by OS:
 
 `?os=Android`
+
+Filter by storage:
+
+`?storage=128GB`
+
+Filter by RAM:
+
+`?ram=4GB`
 
 ### Retrieve two devices (detailed; for comparison)
 `GET /api/devices/compare/:device1-:device2`
